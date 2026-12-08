@@ -1,8 +1,8 @@
 {
-  "name": "smart-marketplace-m1",
-  "version": "1.0.0",
+  "name": "smart-marketplace-m2",
+  "version": "2.0.0",
   "private": true,
-  "description": "Smart Marketplace Search and Real Time Analytics System \u2014 marketplace catalogue and algorithm performance workbench for AEDS Module 1",
+  "description": "Smart Marketplace Search and Real Time Analytics System \u2014 Modules 1\u20132, Sessions 1\u201312",
   "scripts": {
     "test": "node tests/engine.test.js"
   },

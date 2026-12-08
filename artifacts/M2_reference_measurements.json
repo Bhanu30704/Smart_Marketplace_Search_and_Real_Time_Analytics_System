@@ -1,0 +1,45 @@
+{
+  "release": "M2",
+  "sessions": "L07_T07–L12_T12",
+  "note": "Deterministic small-fixture correctness outputs, not performance claims.",
+  "session7": {
+    "fenwickRangeSum_indices_2_to_8": 132,
+    "lazyRangeSum_indices_1_to_8": 55
+  },
+  "session8": {
+    "V0": 60,
+    "V1": 74,
+    "V2": 88
+  },
+  "session9": {
+    "combinedTextLength": 117,
+    "suffixCount": 117,
+    "lcpCount": 116,
+    "laptopPositions": [
+      12,
+      88
+    ]
+  },
+  "session10": {
+    "sample": "banana",
+    "stateCount": 10,
+    "ana": true,
+    "apple": false
+  },
+  "session11": {
+    "HLD_path_3_to_5": 63,
+    "cycleMoveRejected": true
+  },
+  "session12": {
+    "MoAnswers": [
+      4,
+      6,
+      7,
+      7,
+      7
+    ],
+    "windowMoves": 64,
+    "blockSize": 4,
+    "sortedBlockCountLE18": 4
+  }
+}
